@@ -33,6 +33,15 @@ Une activité de vente de véhicules a été évoquée comme piste de besoin, ma
 - [Sécurité et données](docs/05-SECURITE-DONNEES.md)
 - [Feuille de route](docs/06-ROADMAP.md)
 - [Registre des décisions](docs/07-REGISTRE-DECISIONS.md)
+- [Fiche de découverte client](docs/TEMPLATE-DECOUVERTE-CLIENT.md)
+- [Fiche de mission](docs/TEMPLATE-FICHE-MISSION.md)
+
+## Backlog GitHub
+
+- [LEADFLOW-001 — Valider le segment et le problème du premier pilote](https://github.com/neV-WORLD/LEADFLOW/issues/1)
+- [LEADFLOW-002 — Formaliser l'offre pilote](https://github.com/neV-WORLD/LEADFLOW/issues/2)
+- [LEADFLOW-003 — Vérifier les traitements de données et les formalités](https://github.com/neV-WORLD/LEADFLOW/issues/3)
+- [LEADFLOW-004 — Arbitrer la stack et l'hébergement](https://github.com/neV-WORLD/LEADFLOW/issues/4)
 
 ## Principes
 
@@ -59,7 +68,9 @@ LEADFLOW/
     ├── 04-PROCESSUS-OPERATIONNEL.md
     ├── 05-SECURITE-DONNEES.md
     ├── 06-ROADMAP.md
-    └── 07-REGISTRE-DECISIONS.md
+    ├── 07-REGISTRE-DECISIONS.md
+    ├── TEMPLATE-DECOUVERTE-CLIENT.md
+    └── TEMPLATE-FICHE-MISSION.md
 ```
 
 La documentation de référence est rédigée en français. Aucun framework, hébergeur ou fournisseur de données n'est encore adopté.
