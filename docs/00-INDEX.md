@@ -12,6 +12,7 @@
 | 07 — Registre des décisions | Arbitrages validés et questions ouvertes |
 | [Modèle — Découverte client](TEMPLATE-DECOUVERTE-CLIENT.md) | Trame d'entretien avant de proposer une solution |
 | [Modèle — Fiche de mission](TEMPLATE-FICHE-MISSION.md) | Cadrage, responsabilités et recette d'une prestation |
+| [08 — Grille de validation du pilote](08-GRILLE-VALIDATION-PILOTE.md) | Comparer les observations et décider si un pilote est justifié |
 
 ## Règle de lecture
 
