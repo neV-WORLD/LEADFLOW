@@ -12,6 +12,7 @@
 | 07 — Registre des décisions | Arbitrages validés et questions ouvertes |
 | [Modèle — Découverte client](TEMPLATE-DECOUVERTE-CLIENT.md) | Trame d'entretien avant de proposer une solution |
 | [Modèle — Fiche de mission](TEMPLATE-FICHE-MISSION.md) | Cadrage, responsabilités et recette d'une prestation |
+| [09 — Guide d'entretien de découverte](09-GUIDE-ENTRETIEN-DECOUVERTE.md) | Script neutre et méthode de prise de notes |
 
 ## Règle de lecture
 
